@@ -1,0 +1,5 @@
+# /etc/fail2ban/jail.d/zz-lab-kamailio.local (VM FreePBX)
+# O fail2ban do FreePBX baniu o Kamailio (192.168.1.12) por tentativas de
+# INVITE com 401. Whitelist permanente do proxy do laboratorio.
+[DEFAULT]
+ignoreip = 127.0.0.1/8 ::1 192.168.1.12
